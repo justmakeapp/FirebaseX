@@ -43,7 +43,7 @@ public extension DataSnapshot {
     }
 }
 
-public struct DataSnapshotDiffResult {
+public struct DataSnapshotDiffResult: Sendable {
     public let added: [DataSnapshot]
     public let modified: [DataSnapshot]
     public let deleted: [DataSnapshot]
